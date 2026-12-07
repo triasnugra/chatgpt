@@ -28318,7 +28318,19 @@
   "seq": 903,
   "prev": "6eac834afe0b0cdaeafa",
   "h": "040c8a3ee9faff8f471a",
-  "tx": 1796310000000
+  "tx": 1796310000000,
+  "bm": {
+   "e": 42.49,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796652000000
+  },
+  "bi": {
+   "e": 42.49,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796425200000
+  }
  },
  {
   "id": "2026-12-03|Aturan Eliz|SNDKB",
@@ -29531,13 +29543,26 @@
   "keyakinan": "",
   "alasan": "Fib 0.75 tren turun, searah tren",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 956,
   "prev": "77acc3987149dcbf1635",
-  "h": "20c8f1f2bffb2a7f762d"
+  "h": "20c8f1f2bffb2a7f762d",
+  "tx": 1796619600000,
+  "bm": {
+   "e": 0.001617,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796554800000
+  },
+  "bi": {
+   "e": 0.001617,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796536800000
+  }
  },
  {
   "id": "2026-12-06|Aturan Eliz|WBTC",
