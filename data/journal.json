@@ -31858,13 +31858,14 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, OBV divergence, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1038,
   "prev": "725566e4b8de9d0715e4",
-  "h": "1d9cd3ace1fc201c8260"
+  "h": "1d9cd3ace1fc201c8260",
+  "tx": 1797487200000
  },
  {
   "id": "2026-12-16|Aturan Eliz|CFG",
@@ -32091,13 +32092,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1047,
   "prev": "84658baab9a82390676c",
-  "h": "cc6d41877cafcbc7df0d"
+  "h": "cc6d41877cafcbc7df0d",
+  "tx": 1797480000000,
+  "bm": {
+   "e": 3.859,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797411600000
+  },
+  "bi": {
+   "e": 3.859,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797487200000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|TAO",
@@ -32137,13 +32151,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1049,
   "prev": "d51421ea28fd314fa9b2",
-  "h": "f037242b70790df1ae58"
+  "h": "f037242b70790df1ae58",
+  "tx": 1797476400000,
+  "bm": {
+   "e": 7.041,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797429600000
+  },
+  "bi": {
+   "e": 7.041,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797476400000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|SUI",
@@ -32472,13 +32499,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1063,
   "prev": "527f2b1e5669393b1133",
-  "h": "f8a1edd00ffda8049837"
+  "h": "f8a1edd00ffda8049837",
+  "tx": 1797483600000,
+  "bm": {
+   "e": 0.105,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797483600000
+  },
+  "bi": {
+   "e": 0.105,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797494400000
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|SUI",
