@@ -1,8 +1,8 @@
 # Forward test CryptoEliz
 
 - Mulai: 2026-10-14T00:39:16.289Z | agen: Aturan Eliz | mesin terkunci: 0537067ed55fc5be
-- Integritas jurnal: OK (1072 baris tersegel, ujung rantai b5c711535418d91879e0)
-- Tercatat sesuai protokol: 130 (selesai 130, menunggu 0, dilewati dedupe 160, DIABAIKAN karena mesin berubah: 340)
+- Integritas jurnal: OK (1096 baris tersegel, ujung rantai f730a6cfe520307f8f9b)
+- Tercatat sesuai protokol: 130 (selesai 130, menunggu 0, dilewati dedupe 160, DIABAIKAN karena mesin berubah: 349)
 
 ## Kemajuan menuju evaluasi
 
