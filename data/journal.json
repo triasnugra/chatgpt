@@ -33822,13 +33822,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, OBV divergence, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1098,
   "prev": "35679ed217fd19277cdc",
-  "h": "e98296c35a19ca168fed"
+  "h": "e98296c35a19ca168fed",
+  "tx": 1798256976335,
+  "bm": {
+   "e": 0.7907,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797804000000
+  },
+  "bi": {
+   "e": 0.7907,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797865200000
+  }
  },
  {
   "id": "2026-12-19|Aturan Eliz|WLD",
@@ -34157,13 +34170,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1112,
   "prev": "61b7ac34f9fe9bb11fec",
-  "h": "46fde001553dd9267ccc"
+  "h": "46fde001553dd9267ccc",
+  "tx": 1798256976337,
+  "bm": {
+   "e": 451,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797858000000
+  },
+  "bi": {
+   "e": 451,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797976800000
+  }
  },
  {
   "id": "2026-12-19|Aturan Eliz|SOL",
@@ -37956,5 +37982,28 @@
   "seq": 1274,
   "prev": "2a5fd58b2b98c0b131b9",
   "h": "7e8864d7d7df9a59c48d"
+ },
+ {
+  "id": "2026-12-26|Aturan Eliz|INJ",
+  "waktu": "2026-12-26 04:33 UTC",
+  "t": 1798259582425,
+  "due": 1798864382425,
+  "agen": "Aturan Eliz",
+  "aset": "INJ",
+  "arah": "LONG",
+  "entry": 4.759,
+  "sl": 4.6162,
+  "tp": 5.0445,
+  "harga_awal": 5.254,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim, RSI divergence | FILTER: Target sudah tercapai sebelum entry; setup basi, jangan diterbitkan",
+  "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
+  "hasil": "NO_TRADE",
+  "R": "",
+  "engine": "dcfc14e83216c90f",
+  "fwd": 1,
+  "seq": 1275,
+  "prev": "7e8864d7d7df9a59c48d",
+  "h": "e15a0b946ac11853c51c"
  }
 ]
