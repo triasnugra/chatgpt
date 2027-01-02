@@ -39336,13 +39336,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1314,
   "prev": "22166d2b2ec6c6012e82",
-  "h": "688a882067da0544263f"
+  "h": "688a882067da0544263f",
+  "tx": 1798902000000,
+  "bm": {
+   "e": 7.426,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798675200000
+  },
+  "bi": {
+   "e": 7.426,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798898400000
+  }
  },
  {
   "id": "2026-12-30|Aturan Eliz|MEME",
@@ -39448,7 +39461,19 @@
   "seq": 1318,
   "prev": "0aa329efd252af24dddd",
   "h": "0f45211e26a1b7f12f50",
-  "tx": 1798725600000
+  "tx": 1798725600000,
+  "bm": {
+   "e": 59.61,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798718400000
+  },
+  "bi": {
+   "e": 59.61,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798898400000
+  }
  },
  {
   "id": "2026-12-30|Aturan Eliz|NEAR",
